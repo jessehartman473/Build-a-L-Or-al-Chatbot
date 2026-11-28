@@ -1,0 +1,9 @@
+name = "loreal-beauty-concierge"
+main = "worker.js"
+compatibility_date = "2026-11-27"
+
+[assets]
+directory = "."
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+exclude = ["worker.js", "wrangler.toml", "README.md", ".git/**"]
